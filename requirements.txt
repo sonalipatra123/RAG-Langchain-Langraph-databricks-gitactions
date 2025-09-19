@@ -1,0 +1,38 @@
+# Core RAG dependencies
+langchain
+langchain-community
+faiss-cpu
+numpy
+pandas
+
+# Databricks integration
+databricks-sdk
+databricks-cli
+
+# Document processing
+pypdf
+python-docx
+python-pptx
+openpyxl
+
+# Text processing
+tiktoken
+sentence-transformers
+
+# API and web
+fastapi
+uvicorn
+requests
+
+# Configuration and utilities
+pyyaml
+python-dotenv
+pydantic
+
+# Development and testing
+pytest
+pytest-asyncio
+
+# Optional: Advanced features
+langgraph
+langsmith
